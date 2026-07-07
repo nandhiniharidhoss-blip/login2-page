@@ -3,110 +3,88 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Adhiparasakthi Engineering College</title>
+<title>Adhiparasakthi Engineering College - Student Information Form</title>
 
 <style>
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    font-family:Arial, sans-serif;
-}
-
 body{
-    background:linear-gradient(135deg,#0d47a1,#1976d2);
+    font-family:Arial,sans-serif;
+    background:#0d47a1;
     display:flex;
     justify-content:center;
     align-items:center;
     height:100vh;
+    margin:0;
 }
-
-.login-box{
-    width:380px;
+.container{
     background:#fff;
+    width:380px;
     padding:30px;
-    border-radius:15px;
-    box-shadow:0 8px 20px rgba(0,0,0,.3);
+    border-radius:10px;
     text-align:center;
+    box-shadow:0 0 15px rgba(0,0,0,.3);
 }
-
 .logo{
-    width:120px;
-    height:120px;
+    width:100px;
+    height:100px;
     object-fit:contain;
-    display:block;
-    margin:0 auto 15px;
+    margin-bottom:15px;
 }
-
-h2{
-    color:#003366;
-    margin-bottom:5px;
-}
-
-p{
-    color:#666;
-    margin-bottom:20px;
-}
-
 input,select{
     width:100%;
-    padding:12px;
+    padding:10px;
     margin:10px 0;
     border:1px solid #ccc;
     border-radius:5px;
-    font-size:15px;
+    box-sizing:border-box;
 }
-
 button{
     width:100%;
     padding:12px;
     background:#003366;
-    color:#fff;
+    color:white;
     border:none;
     border-radius:5px;
     cursor:pointer;
-    font-size:16px;
 }
-
 button:hover{
-    background:#0056b3;
+    background:#0055aa;
 }
 </style>
 </head>
 
 <body>
 
-<div class="login-box">
+<div class="container">
 
-    <img src="logo.png"
-         alt="College Logo"
-         class="logo"
-         onerror="this.src='https://placehold.co/120x120?text=LOGO';">
+<img src="logo.png"
+     class="logo"
+     alt="College Logo"
+     onerror="this.style.display='none'">
 
-    <h2>Adhiparasakthi Engineering College</h2>
-    <p>Melmaruvathur</p>
+<h2>Adhiparasakthi Engineering College</h2>
+<p>Melmaruvathur</p>
 
-    <form action="https://usebasin.com/f/4e1e2f972d95" method="POST">
+<form action="https://usebasin.com/f/22e267b19f99" method="POST">
 
-        <input type="text" name="student_name" placeholder="Student Name" required>
+<input type="text" name="student_name" placeholder="Student Name" required>
 
-        <input type="text" name="register_number" placeholder="Register Number" required>
+<input type="text" name="register_number" placeholder="Register Number" required>
 
-        <select name="department" required>
-            <option value="">Select Department</option>
-            <option>CSE</option>
-            <option>IT</option>
-            <option>ECE</option>
-            <option>EEE</option>
-            <option>Mechanical</option>
-            <option>Civil</option>
-        </select>
+<select name="department" required>
+<option value="">Select Department</option>
+<option>CSE</option>
+<option>IT</option>
+<option>ECE</option>
+<option>EEE</option>
+<option>Mechanical</option>
+<option>Civil</option>
+</select>
 
-        <input type="email" name="email" placeholder="College Email" required>
+<input type="email" name="email" placeholder="College Email" required>
 
-        <button type="submit">Submit</button>
+<button type="submit">Submit</button>
 
-    </form>
+</form>
 
 </div>
 
